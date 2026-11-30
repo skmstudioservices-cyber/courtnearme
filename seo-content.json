@@ -1,0 +1,74 @@
+{
+  "origin": "https://courtnearme.pages.dev",
+  "siteName": "Courts Near Me",
+  "slug": "court-visit-and-ecourts-services-guide",
+  "categoryLabel": "court",
+  "kicker": "Court information and citizen services",
+  "title": "Finding a Court in India: Case Status, Court Complexes and Visit Preparation",
+  "description": "Use official eCourts services to identify court information, check case status and prepare for a court visit without relying on unofficial legal advice.",
+  "intro": "Court buildings, benches, tribunals and filing counters have different jurisdictions and responsibilities. A nearby court listing is a location aid; use the official court or eCourts service to verify the case forum, cause list, filing counter and current notice before travelling.",
+  "guideCardTitle": "Court guide: eCourts, case status and visit preparation",
+  "guideCardDescription": "Check the correct court and official case information before attending a hearing or filing counter.",
+  "sections": [
+    {
+      "heading": "Identify the correct court and case forum",
+      "body": "The appropriate court can depend on jurisdiction, case type, district, level of appeal and applicable law. A district court, high court bench, tribunal, family court and consumer commission are not interchangeable. Check the case documents or consult a qualified legal professional to confirm the correct forum and location.",
+      "points": [
+        "Use the court name and case details from official paperwork.",
+        "Confirm the court complex, building, courtroom and filing section.",
+        "Check whether the matter is listed at a bench or satellite court.",
+        "Do not rely on a general map pin to determine legal jurisdiction."
+      ]
+    },
+    {
+      "heading": "Use official eCourts services for case information",
+      "body": "The eCourts portal provides digital services such as case status, orders, cause lists and court information for participating courts. Search using the case number, party name or other official search option available for the relevant court. Verify the latest date and court notice because schedules and listings can change.",
+      "points": [
+        "Use the official eCourts portal for case status and orders.",
+        "Check the latest cause list before attending.",
+        "Keep the case number and court details from official documents.",
+        "Use official court websites for local notices and filing instructions."
+      ]
+    },
+    {
+      "heading": "Prepare for a court visit or filing counter",
+      "body": "Read the notice or order carefully and confirm the attendance date, time, building and documents required. Court security, entry rules, copying counters and filing processes vary. Legal representation, filing requirements and deadlines are matters for a qualified advocate or official court guidance; a directory cannot advise on a case strategy.",
+      "points": [
+        "Carry the notice, case reference and documents requested.",
+        "Allow time for security and locating the courtroom.",
+        "Check current entry, photography and device rules.",
+        "Keep filing acknowledgements and order copies safely."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I check a court case status online in India?",
+      "a": "The official eCourts services provide case information for participating courts. Use the case number or the search option available for the relevant court and verify the latest entry."
+    },
+    {
+      "q": "How do I know which court has jurisdiction?",
+      "a": "Check official case documents and court information or consult a qualified advocate. A nearby court listing does not determine the correct legal forum."
+    },
+    {
+      "q": "What is a court cause list?",
+      "a": "A cause list is the court's schedule of matters listed for a particular date or session. Check the latest official list before travelling."
+    },
+    {
+      "q": "Can this directory provide legal advice?",
+      "a": "No. It is a location and information aid. For legal advice, case strategy or deadlines, consult a qualified advocate or an official legal services resource."
+    }
+  ],
+  "sources": [
+    {
+      "label": "eCourts Services",
+      "url": "https://ecourts.gov.in/",
+      "note": "Official Indian court services and case information."
+    },
+    {
+      "label": "National Legal Services Authority",
+      "url": "https://nalsa.gov.in/",
+      "note": "Official legal services and assistance information."
+    }
+  ]
+}
