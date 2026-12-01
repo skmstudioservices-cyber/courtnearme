@@ -70,5 +70,66 @@
       "url": "https://nalsa.gov.in/",
       "note": "Official legal services and assistance information."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "court-visit-case-details-cause-lists-and-security-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "court",
+      "title": "Preparing for a Court Visit: Case Details, Cause Lists and Security Rules",
+      "description": "A practical court-visit checklist covering the correct court complex, case information, official cause lists, entry requirements and legal assistance.",
+      "intro": "A court location listing can help you find a court complex, but it cannot confirm a hearing date, courtroom or case status. Verify case information through official court channels and follow the directions in your notice or from your advocate.",
+      "sections": [
+        {
+          "heading": "Confirm the correct court and case details",
+          "body": "Court complexes may contain multiple courts, buildings and filing sections. Match the court name, case number, parties and date with your official notice. If a matter has been transferred or listed in a different court, rely on the latest official court record rather than a directory map.",
+          "points": [
+            "Check the court name, case number and hearing date on your notice.",
+            "Use the official eCourts or court website for current case information.",
+            "Confirm the building or courtroom from the latest official list."
+          ]
+        },
+        {
+          "heading": "Check the cause list and entry instructions",
+          "body": "Cause lists and courtroom assignments may be updated. Review the court's published list on the day of the hearing and follow security, identification, device and visitor rules displayed at the complex. Allow time for entry checks and finding the relevant courtroom.",
+          "points": [
+            "Recheck the cause list and courtroom assignment on the hearing day.",
+            "Carry the documents and identification required by the court.",
+            "Follow security instructions and restrictions on photography or recording."
+          ]
+        },
+        {
+          "heading": "Prepare documents and seek qualified legal help",
+          "body": "Organise notices, filings, receipts and supporting documents in the order you may need them. Keep copies where appropriate and make a note of deadlines or directions given by the court. For advice about rights, procedure or case strategy, consult a qualified advocate rather than relying on a location directory.",
+          "points": [
+            "Keep case papers and official notices organised and accessible.",
+            "Note deadlines and directions communicated by the court.",
+            "Ask a qualified advocate about legal questions or procedural uncertainty."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a map listing tell me whether my case is listed today?",
+          "a": "No. Check the official court cause list or case-status service using your case details."
+        },
+        {
+          "q": "What should I carry to a court visit?",
+          "a": "Follow your notice and the court's current entry rules. Typically, keep relevant case papers and required identification ready."
+        },
+        {
+          "q": "Can a directory provide legal advice?",
+          "a": "No. A location directory only helps with finding a court. Consult a qualified advocate for legal advice."
+        }
+      ],
+      "sources": [
+        {
+          "label": "eCourts Services",
+          "url": "https://ecourts.gov.in/",
+          "note": "Official court case information and eCourts services."
+        }
+      ]
+    }
   ]
 }
